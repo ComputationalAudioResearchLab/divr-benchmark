@@ -1,20 +1,23 @@
 """
 Generates the task sets shipped in divr_benchmark/tasks.
 
+Usage: python scripts/generate_shipped_tasks.py <data_store_path> <output_path> [cross_test_db ...]
+
 Ported from acm_transactions_2025/src/tasks_generator.py (removed in b9bcf5f),
 which generated tasks/v1. Only the SVD metadata (svd/data.json) is needed for the
 SVD tasks; the cross-database tests need the other databases.
 """
 
 import asyncio
+import sys
 from pathlib import Path
 from typing import Dict, List
 from divr_diagnosis import diagnosis_maps
 
-from .GeneratorV1 import GeneratorV1
-from .generator import DatabaseFunc, Dataset
-from .task import Task
-from .databases import SVD
+from divr_benchmark.task_generator.GeneratorV1 import GeneratorV1
+from divr_benchmark.task_generator.generator import DatabaseFunc, Dataset
+from divr_benchmark.task_generator.task import Task
+from divr_benchmark.task_generator.databases import SVD
 
 SUFFIXES = {
     "phrase": ["-phrase.wav"],
@@ -149,3 +152,15 @@ def count_per_label(tasks: List[Task]) -> Dict[str, int]:
     for task in tasks:
         counts[task.label.name] = counts.get(task.label.name, 0) + 1
     return counts
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    asyncio.run(
+        generate_shipped_tasks(
+            source_path=Path(sys.argv[1]),
+            tasks_path=Path(sys.argv[2]),
+            cross_test_databases=sys.argv[3:],
+        )
+    )
