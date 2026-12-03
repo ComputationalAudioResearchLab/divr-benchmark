@@ -11,6 +11,7 @@ from ...prepare_dataset.processed import (
 )
 import re
 
+
 class FEMH(Base):
 
     DB_NAME = "femh"
@@ -61,7 +62,9 @@ class FEMH(Base):
                             diagnosis=[diagnosis],  # Diagnosis list (single diagnosis)
                             files=[
                                 ProcessedFile(
-                                    path=Path(f"{source_path}/selectwav/{speaker_id}.wav")
+                                    path=Path(
+                                        f"{source_path}/selectwav/{speaker_id}.wav"
+                                    )
                                 )
                             ],  # Audio file list
                             num_files=num_files,  # File count: 1
@@ -91,9 +94,6 @@ class FEMH(Base):
             FileNotFoundError: When Excel file is not found
             ValueError: When Excel file column structure doesn't match expectations
         """
-       
-
-        
 
         # Read Excel file (contains 2001 rows: 1 header row + 2000 data rows)
         df = pd.read_excel(f"{source_path}/selectwav/medicalhistory.xlsx")
@@ -104,17 +104,16 @@ class FEMH(Base):
         # Convert gender column to string type, convert 1 and 2 to 'male' and 'female'
         df["Sex"] = df["Sex"].astype(str).apply(self.__clean_sex)
         # Clean diagnosis terms
-        df["Disease category"] = df[
-            "Disease category"
-        ].apply(self.__clean_diagnosis)
-       
+        df["Disease category"] = df["Disease category"].apply(self.__clean_diagnosis)
+
         return df
+
     def __clean_diagnosis(self, diagnosis: str) -> str:
         diagnosis = diagnosis.lower().strip()
         diagnosis = re.sub(r"[0-9\.]+", "", diagnosis)
         diagnosis = diagnosis.replace("’", "'")
         return diagnosis
-    
+
     def __clean_sex(self, sex: str) -> str:
         sex = sex.replace("1", "male").replace("2", "female")
         return sex
