@@ -1,0 +1,195 @@
+contact_pachydermia:
+  female:
+    age_stats:
+      max: 61
+      mean: 61
+      min: 61
+      std: null
+    total: 1
+  male:
+    age_stats:
+      max: 76
+      mean: 54.04
+      min: 29
+      std: 13.389921583041478
+    total: 25
+cordectomy:
+  female:
+    age_stats:
+      max: 52
+      mean: 52
+      min: 52
+      std: null
+    total: 1
+  male:
+    age_stats:
+      max: 78
+      mean: 60.166666666666664
+      min: 45
+      std: 9.108819255825319
+    total: 18
+dysphonia:
+  female:
+    age_stats:
+      max: 73
+      mean: 46.68181818181818
+      min: 18
+      std: 17.08908413393756
+    total: 22
+  male:
+    age_stats:
+      max: 71
+      mean: 45.90909090909091
+      min: 11
+      std: 17.325755919492178
+    total: 22
+functional_dysphonia:
+  female:
+    age_stats:
+      max: 74
+      mean: 46.473684210526315
+      min: 16
+      std: 15.140311043442152
+    total: 38
+  male:
+    age_stats:
+      max: 71
+      mean: 44.476190476190474
+      min: 20
+      std: 16.375649750831407
+    total: 21
+hyperfunctional_dysphonia:
+  female:
+    age_stats:
+      max: 94
+      mean: 44.17283950617284
+      min: 13
+      std: 15.994366292117352
+    total: 81
+  male:
+    age_stats:
+      max: 73
+      mean: 44.90909090909091
+      min: 22
+      std: 13.680194708874843
+    total: 33
+laryngitis:
+  female:
+    age_stats:
+      max: 77
+      mean: 47.88235294117647
+      min: 12
+      std: 16.38322258210173
+    total: 34
+  male:
+    age_stats:
+      max: 77
+      mean: 48.79545454545455
+      min: 16
+      std: 16.49464965467421
+    total: 44
+normal:
+  female:
+    age_stats:
+      max: 84
+      mean: 26.965065502183407
+      min: 9
+      std: 13.093074459024141
+    total: 229
+  male:
+    age_stats:
+      max: 69
+      mean: 33.46153846153846
+      min: 16
+      std: 12.617379099991192
+    total: 195
+psychogenic_dysphonia:
+  female:
+    age_stats:
+      max: 63
+      mean: 46.88
+      min: 26
+      std: 12.152914602404369
+    total: 25
+  male:
+    age_stats:
+      max: 63
+      mean: 51.90909090909091
+      min: 28
+      std: 9.94439083558712
+    total: 11
+recurrent_paralysis:
+  female:
+    age_stats:
+      max: 79
+      mean: 54.03508771929825
+      min: 21
+      std: 15.099627375109888
+    total: 57
+  male:
+    age_stats:
+      max: 81
+      mean: 55.7
+      min: 14
+      std: 16.36631938636205
+    total: 40
+reinkes_edema:
+  female:
+    age_stats:
+      max: 73
+      mean: 53.63157894736842
+      min: 34
+      std: 11.494977291146625
+    total: 19
+  male:
+    age_stats:
+      max: 65
+      mean: 58.5
+      min: 52
+      std: 5.686240703077327
+    total: 4
+spasmodic_dysphonia:
+  female:
+    age_stats:
+      max: 60
+      mean: 48
+      min: 36
+      std: 16.97056274847714
+    total: 2
+  male:
+    age_stats:
+      max: 71
+      mean: 63.5
+      min: 56
+      std: 10.606601717798213
+    total: 2
+unclassified:
+  female:
+    age_stats:
+      max: 87
+      mean: 46.35897435897436
+      min: 9
+      std: 22.06030870076413
+    total: 39
+  male:
+    age_stats:
+      max: 85
+      mean: 42.114285714285714
+      min: 6
+      std: 23.186927641353826
+    total: 35
+vocal_fold_polyp:
+  female:
+    age_stats:
+      max: 79
+      mean: 57.833333333333336
+      min: 42
+      std: 13.257702163899545
+    total: 6
+  male:
+    age_stats:
+      max: 78
+      mean: 51.18181818181818
+      min: 29
+      std: 16.283845871403855
+    total: 11

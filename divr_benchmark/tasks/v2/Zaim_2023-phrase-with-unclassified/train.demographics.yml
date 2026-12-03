@@ -1,0 +1,90 @@
+laryngitis:
+  female:
+    age_stats:
+      max: 77
+      mean: 45.78378378378378
+      min: 12
+      std: 15.732371324994446
+    total: 37
+  male:
+    age_stats:
+      max: 77
+      mean: 48.5
+      min: 18
+      std: 16.10732584714005
+    total: 38
+normal:
+  female:
+    age_stats:
+      max: 84
+      mean: 26.934497816593886
+      min: 9
+      std: 13.164282062641165
+    total: 229
+  male:
+    age_stats:
+      max: 69
+      mean: 33.5025641025641
+      min: 16
+      std: 12.590445714445357
+    total: 195
+psychogenic_dysphonia:
+  female:
+    age_stats:
+      max: 68
+      mean: 47.71875
+      min: 18
+      std: 12.187339742536105
+    total: 32
+  male:
+    age_stats:
+      max: 63
+      mean: 51.6
+      min: 28
+      std: 10.426462061078587
+    total: 10
+spasmodic_dysphonia:
+  female:
+    age_stats:
+      max: 68
+      mean: 54.666666666666664
+      min: 36
+      std: 16.65332799572906
+    total: 3
+  male:
+    age_stats:
+      max: 56
+      mean: 56
+      min: 56
+      std: null
+    total: 1
+unclassified:
+  female:
+    age_stats:
+      max: 94
+      mean: 47.384892086330936
+      min: 9
+      std: 17.936290838679117
+    total: 278
+  male:
+    age_stats:
+      max: 89
+      mean: 48.050632911392405
+      min: 6
+      std: 18.58231713729335
+    total: 237
+vocal_fold_polyp:
+  female:
+    age_stats:
+      max: 68
+      mean: 57
+      min: 47
+      std: 8.717797887081348
+    total: 5
+  male:
+    age_stats:
+      max: 78
+      mean: 51.916666666666664
+      min: 29
+      std: 17.505626801030854
+    total: 12

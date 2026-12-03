@@ -1,0 +1,60 @@
+functional_dysphonia:
+  female:
+    age_stats:
+      max: 60
+      mean: 46.2
+      min: 24
+      std: 12.497110777206776
+    total: 10
+  male:
+    age_stats:
+      max: 66
+      mean: 66
+      min: 66
+      std: null
+    total: 1
+laryngitis:
+  female:
+    age_stats:
+      max: 53
+      mean: 53
+      min: 53
+      std: null
+    total: 1
+  male:
+    age_stats:
+      max: 69
+      mean: 57.90909090909091
+      min: 45
+      std: 7.368236498030522
+    total: 11
+normal:
+  female:
+    age_stats:
+      max: 29
+      mean: 21.96078431372549
+      min: 20
+      std: 2.5056798224332293
+    total: 51
+  male:
+    age_stats:
+      max: 28
+      mean: 22.833333333333332
+      min: 20
+      std: 2.6227443411030134
+    total: 12
+unclassified:
+  female:
+    age_stats:
+      max: 69
+      mean: 50.49230769230769
+      min: 28
+      std: 11.089300976790474
+    total: 65
+  male:
+    age_stats:
+      max: 77
+      mean: 60.853658536585364
+      min: 41
+      std: 7.564922258720694
+    total: 41

@@ -1,0 +1,971 @@
+svd_1003_1519_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/1003/1519/1519-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1003'
+svd_1019_1538_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1019/1538/1538-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1019'
+svd_1027_1573_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/1027/1573/1573-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1027'
+svd_1055_1740_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1055/1740/1740-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1055'
+svd_1061_1730_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/1061/1730/1730-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1061'
+svd_1065_1734_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/female/1065/1734/1734-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1065'
+svd_1073_1840_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/1073/1840/1840-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1073'
+svd_1104_1879_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/1104/1879/1879-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1104'
+svd_1108_1883_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1108/1883/1883-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1108'
+svd_1121_1924_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/1121/1924/1924-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1121'
+svd_1175_2203_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/female/1175/2203/2203-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1175'
+svd_1182_2210_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1182/2210/2210-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1182'
+svd_1184_2249_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/male/1184/2249/2249-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1184'
+svd_1186_2251_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/1186/2251/2251-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1186'
+svd_1194_2259_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1194/2259/2259-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1194'
+svd_1199_2264_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1199/2264/2264-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1199'
+svd_1202_2280_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/1202/2280/2280-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1202'
+svd_1205_2283_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1205/2283/2283-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1205'
+svd_120_890_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/120/890/890-i_n.wav
+  - svd/pathological/female/120/355/355-i_n.wav
+  - svd/healthy/female/120/104/104-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '120'
+svd_124_114_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/124/114/114-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '124'
+svd_127_117_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/127/117/117-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '127'
+svd_12_10_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/12/10/10-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '12'
+svd_1304_107_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/1304/107/107-i_n.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1304'
+svd_1306_109_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/male/1306/109/109-i_n.wav
+  gender: male
+  label: vocal_fold_polyp
+  speaker_id: '1306'
+svd_1312_120_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1312/120/120-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '1312'
+svd_1321_142_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/female/1321/142/142-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '1321'
+svd_1329_150_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/female/1329/150/150-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '1329'
+svd_1339_350_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/female/1339/350/350-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1339'
+svd_1342_356_0:
+  age: 51
+  audio_keys:
+  - svd/pathological/female/1342/356/356-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '1342'
+svd_1344_358_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/male/1344/358/358-i_n.wav
+  gender: male
+  label: recurrent_paralysis
+  speaker_id: '1344'
+svd_134_132_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/male/134/132/132-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '134'
+svd_1359_450_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/female/1359/450/450-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '1359'
+svd_135_133_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/135/133/133-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '135'
+svd_1381_564_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/female/1381/564/564-i_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '1381'
+svd_1383_627_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/female/1383/627/627-i_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '1383'
+svd_1396_669_0:
+  age: 29
+  audio_keys:
+  - svd/pathological/female/1396/669/669-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1396'
+svd_1401_1331_0:
+  age: 42
+  audio_keys:
+  - svd/pathological/female/1401/1331/1331-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1401'
+svd_1425_742_0:
+  age: 43
+  audio_keys:
+  - svd/pathological/male/1425/742/742-i_n.wav
+  gender: male
+  label: vocal_fold_carcinoma
+  speaker_id: '1425'
+svd_1447_848_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/1447/848/848-i_n.wav
+  gender: female
+  label: psychogenic_dysphonia
+  speaker_id: '1447'
+svd_1470_874_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/1470/874/874-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '1470'
+svd_1490_898_0:
+  age: 28
+  audio_keys:
+  - svd/pathological/female/1490/898/898-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1490'
+svd_1494_901_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/female/1494/901/901-i_n.wav
+  gender: female
+  label: spasmodic_dysphonia
+  speaker_id: '1494'
+svd_1495_902_0:
+  age: 68
+  audio_keys:
+  - svd/pathological/male/1495/902/902-i_n.wav
+  - svd/pathological/male/1495/918/918-i_n.wav
+  - svd/pathological/male/1495/1163/1163-i_n.wav
+  gender: male
+  label: leukoplakia
+  speaker_id: '1495'
+svd_1501_909_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1501/909/909-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1501'
+svd_1527_935_0:
+  age: 32
+  audio_keys:
+  - svd/pathological/male/1527/935/935-i_n.wav
+  gender: male
+  label: leukoplakia
+  speaker_id: '1527'
+svd_1546_1050_0:
+  age: 36
+  audio_keys:
+  - svd/pathological/female/1546/1050/1050-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1546'
+svd_1559_1755_0:
+  age: 75
+  audio_keys:
+  - svd/pathological/male/1559/1755/1755-i_n.wav
+  gender: male
+  label: recurrent_paralysis
+  speaker_id: '1559'
+svd_1583_1186_0:
+  age: 58
+  audio_keys:
+  - svd/pathological/male/1583/1186/1186-i_n.wav
+  gender: male
+  label: leukoplakia
+  speaker_id: '1583'
+svd_1588_1189_0:
+  age: 25
+  audio_keys:
+  - svd/pathological/female/1588/1189/1189-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1588'
+svd_1643_1257_0:
+  age: 32
+  audio_keys:
+  - svd/pathological/female/1643/1257/1257-i_n.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '1643'
+svd_1679_1294_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/female/1679/1294/1294-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1679'
+svd_1694_1309_0:
+  age: 42
+  audio_keys:
+  - svd/pathological/female/1694/1309/1309-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1694'
+svd_16_14_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/16/14/14-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '16'
+svd_1701_1317_0:
+  age: 42
+  audio_keys:
+  - svd/pathological/male/1701/1317/1317-i_n.wav
+  gender: male
+  label: vocal_fold_polyp
+  speaker_id: '1701'
+svd_1710_1326_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/female/1710/1326/1326-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1710'
+svd_1717_1334_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/male/1717/1334/1334-i_n.wav
+  gender: male
+  label: vocal_fold_polyp
+  speaker_id: '1717'
+svd_1758_1407_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/female/1758/1407/1407-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '1758'
+svd_1759_1408_0:
+  age: 65
+  audio_keys:
+  - svd/pathological/female/1759/1408/1408-i_n.wav
+  gender: female
+  label: psychogenic_dysphonia
+  speaker_id: '1759'
+svd_1771_1418_0:
+  age: 68
+  audio_keys:
+  - svd/pathological/female/1771/1418/1418-i_n.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '1771'
+svd_1782_1441_0:
+  age: 36
+  audio_keys:
+  - svd/pathological/female/1782/1441/1441-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1782'
+svd_1790_1443_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/1790/1443/1443-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1790'
+svd_1806_1458_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/male/1806/1458/1458-i_n.wav
+  gender: male
+  label: vocal_fold_carcinoma
+  speaker_id: '1806'
+svd_1854_1547_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/female/1854/1547/1547-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '1854'
+svd_1869_1562_0:
+  age: 29
+  audio_keys:
+  - svd/pathological/female/1869/1562/1562-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '1869'
+svd_1973_1673_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1973/1673/1673-i_n.wav
+  gender: female
+  label: psychogenic_dysphonia
+  speaker_id: '1973'
+svd_1993_1694_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/female/1993/1694/1694-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1993'
+svd_2024_1760_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/female/2024/1760/1760-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '2024'
+svd_2041_1777_0:
+  age: 43
+  audio_keys:
+  - svd/pathological/female/2041/1777/1777-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '2041'
+svd_2090_1825_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/female/2090/1825/1825-i_n.wav
+  - svd/pathological/female/2090/1955/1955-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '2090'
+svd_2114_1889_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/2114/1889/1889-i_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '2114'
+svd_2116_1891_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/female/2116/1891/1891-i_n.wav
+  gender: female
+  label: psychogenic_dysphonia
+  speaker_id: '2116'
+svd_2153_1941_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/female/2153/1941/1941-i_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '2153'
+svd_2169_1959_0:
+  age: 41
+  audio_keys:
+  - svd/pathological/female/2169/1959/1959-i_n.wav
+  gender: female
+  label: psychogenic_dysphonia
+  speaker_id: '2169'
+svd_2188_1977_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/female/2188/1977/1977-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2188'
+svd_2197_1987_0:
+  age: 48
+  audio_keys:
+  - svd/pathological/male/2197/1987/1987-i_n.wav
+  gender: male
+  label: leukoplakia
+  speaker_id: '2197'
+svd_2242_2033_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/female/2242/2033/2033-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '2242'
+svd_2251_2062_0:
+  age: 28
+  audio_keys:
+  - svd/pathological/female/2251/2062/2062-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '2251'
+svd_2291_2102_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/female/2291/2102/2102-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '2291'
+svd_2311_2122_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/female/2311/2122/2122-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '2311'
+svd_2359_2182_0:
+  age: 70
+  audio_keys:
+  - svd/pathological/male/2359/2182/2182-i_n.wav
+  gender: male
+  label: recurrent_paralysis
+  speaker_id: '2359'
+svd_2397_2237_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/female/2397/2237/2237-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '2397'
+svd_2419_2275_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/2419/2275/2275-i_n.wav
+  gender: female
+  label: psychogenic_dysphonia
+  speaker_id: '2419'
+svd_2426_2292_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/female/2426/2292/2292-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '2426'
+svd_2436_2302_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/2436/2302/2302-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2436'
+svd_2442_2308_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/female/2442/2308/2308-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2442'
+svd_2493_2359_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/2493/2359/2359-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2493'
+svd_2558_2424_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/male/2558/2424/2424-i_n.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2558'
+svd_2577_2443_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/male/2577/2443/2443-i_n.wav
+  gender: male
+  label: leukoplakia
+  speaker_id: '2577'
+svd_2593_2459_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/female/2593/2459/2459-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2593'
+svd_2599_2465_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/2599/2465/2465-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '2599'
+svd_2636_2502_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/female/2636/2502/2502-i_n.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2636'
+svd_2640_2506_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/male/2640/2506/2506-i_n.wav
+  gender: male
+  label: functional_dysphonia
+  speaker_id: '2640'
+svd_2645_2511_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/male/2645/2511/2511-i_n.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2645'
+svd_2676_2542_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/male/2676/2542/2542-i_n.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2676'
+svd_2683_2549_0:
+  age: 64
+  audio_keys:
+  - svd/pathological/male/2683/2549/2549-i_n.wav
+  gender: male
+  label: leukoplakia
+  speaker_id: '2683'
+svd_2687_2553_0:
+  age: 42
+  audio_keys:
+  - svd/pathological/female/2687/2553/2553-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '2687'
+svd_2697_2563_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/female/2697/2563/2563-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '2697'
+svd_2699_2565_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/female/2699/2565/2565-i_n.wav
+  gender: female
+  label: recurrent_paralysis
+  speaker_id: '2699'
+svd_2725_2591_0:
+  age: 41
+  audio_keys:
+  - svd/pathological/female/2725/2591/2591-i_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '2725'
+svd_2730_2604_0:
+  age: 40
+  audio_keys:
+  - svd/pathological/female/2730/2604/2604-i_n.wav
+  gender: female
+  label: hyperfunctional_dysphonia
+  speaker_id: '2730'
+svd_27_25_0:
+  age: 27
+  audio_keys:
+  - svd/healthy/female/27/25/25-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '27'
+svd_2_2_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/2/2/2-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '2'
+svd_33_33_0:
+  age: 27
+  audio_keys:
+  - svd/healthy/female/33/33/33-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '33'
+svd_35_35_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/35/35/35-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '35'
+svd_36_36_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/36/36/36-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '36'
+svd_42_42_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/42/42/42-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '42'
+svd_59_59_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/59/59/59-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '59'
+svd_603_675_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/603/675/675-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '603'
+svd_606_678_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/606/678/678-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '606'
+svd_610_682_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/610/682/682-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '610'
+svd_617_689_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/617/689/689-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '617'
+svd_620_695_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/620/695/695-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '620'
+svd_622_697_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/622/697/697-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '622'
+svd_627_702_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/627/702/702-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '627'
+svd_632_694_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/632/694/694-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '632'
+svd_635_709_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/female/635/709/709-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '635'
+svd_638_733_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/638/733/733-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '638'
+svd_795_995_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/male/795/995/995-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '795'
+svd_836_1059_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/836/1059/1059-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '836'
+svd_847_1069_0:
+  age: 27
+  audio_keys:
+  - svd/healthy/male/847/1069/1069-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '847'
+svd_867_1096_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/867/1096/1096-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '867'
+svd_884_1123_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/female/884/1123/1123-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '884'
+svd_885_1124_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/female/885/1124/1124-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '885'
+svd_891_1129_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/891/1129/1129-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '891'
+svd_894_1132_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/894/1132/1132-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '894'
+svd_898_1138_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/898/1138/1138-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '898'
+svd_899_1137_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/female/899/1137/1137-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '899'
+svd_906_1143_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/male/906/1143/1143-i_n.wav
+  gender: male
+  label: normal
+  speaker_id: '906'
+svd_928_1177_0:
+  age: 27
+  audio_keys:
+  - svd/healthy/female/928/1177/1177-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '928'
+svd_933_1180_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/female/933/1180/1180-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '933'
+svd_952_1346_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/952/1346/1346-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '952'
+svd_953_1347_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/953/1347/1347-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '953'
+svd_958_1349_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/958/1349/1349-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '958'
+svd_968_1363_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/968/1363/1363-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '968'
+svd_970_1364_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/970/1364/1364-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '970'
+svd_973_1367_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/973/1367/1367-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '973'
+svd_979_1371_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/979/1371/1371-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '979'
+svd_981_1373_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/female/981/1373/1373-i_n.wav
+  gender: female
+  label: normal
+  speaker_id: '981'

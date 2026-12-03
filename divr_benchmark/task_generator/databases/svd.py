@@ -78,7 +78,7 @@ class SVD(Base):
         files = []
         for file in session["files"]:
             path = Path(
-                f"{source_path}/{classification}/{gender}/{speaker_id}/{session_id}/{file.split('file=')[1]}.wav"
+                f"{source_path}/{classification}/{gender}/{speaker_id}/{session_id}/{file.split('file=')[-1]}.wav"
             )
             if self.__include(path):
                 files += [ProcessedFile(path=path)]
