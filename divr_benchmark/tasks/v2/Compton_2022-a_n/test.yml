@@ -1,0 +1,1200 @@
+svd_1003_1519_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/1003/1519/1519-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1003'
+svd_1008_1527_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1008/1527/1527-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1008'
+svd_1011_1530_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1011/1530/1530-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1011'
+svd_1015_1534_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1015/1534/1534-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1015'
+svd_1017_1536_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/female/1017/1536/1536-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1017'
+svd_1020_1539_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/1020/1539/1539-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1020'
+svd_1022_1541_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/female/1022/1541/1541-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1022'
+svd_1023_1542_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1023/1542/1542-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1023'
+svd_1031_1582_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/1031/1582/1582-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1031'
+svd_1032_1586_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/male/1032/1586/1586-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1032'
+svd_1038_1698_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/1038/1698/1698-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1038'
+svd_1041_1700_0:
+  age: 30
+  audio_keys:
+  - svd/healthy/male/1041/1700/1700-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1041'
+svd_1042_1701_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/1042/1701/1701-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1042'
+svd_1054_1725_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1054/1725/1725-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1054'
+svd_1056_1726_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1056/1726/1726-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1056'
+svd_1059_1728_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1059/1728/1728-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1059'
+svd_1068_1737_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1068/1737/1737-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1068'
+svd_1074_1842_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/1074/1842/1842-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1074'
+svd_1076_1843_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1076/1843/1843-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1076'
+svd_1080_1847_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/male/1080/1847/1847-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1080'
+svd_1081_1848_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/1081/1848/1848-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1081'
+svd_1084_1851_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/1084/1851/1851-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1084'
+svd_1087_1854_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/1087/1854/1854-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1087'
+svd_1088_1855_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/1088/1855/1855-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1088'
+svd_1091_1858_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1091/1858/1858-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1091'
+svd_1095_1870_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/female/1095/1870/1870-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1095'
+svd_1096_1871_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/male/1096/1871/1871-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1096'
+svd_1099_1874_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1099/1874/1874-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1099'
+svd_10_8_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/10/8/8-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '10'
+svd_1103_1878_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1103/1878/1878-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1103'
+svd_1108_1883_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1108/1883/1883-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1108'
+svd_1109_1884_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1109/1884/1884-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1109'
+svd_1111_1886_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1111/1886/1886-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1111'
+svd_1115_1918_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/male/1115/1918/1918-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1115'
+svd_1118_1921_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/1118/1921/1921-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1118'
+svd_1176_2204_0:
+  age: 18
+  audio_keys:
+  - svd/healthy/female/1176/2204/2204-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1176'
+svd_1178_2206_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/female/1178/2206/2206-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1178'
+svd_1179_2207_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1179/2207/2207-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1179'
+svd_1182_2210_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1182/2210/2210-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1182'
+svd_1186_2251_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/1186/2251/2251-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '1186'
+svd_1190_2255_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1190/2255/2255-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1190'
+svd_1192_2257_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1192/2257/2257-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1192'
+svd_1193_2258_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1193/2258/2258-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1193'
+svd_1199_2264_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1199/2264/2264-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1199'
+svd_1201_2279_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1201/2279/2279-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1201'
+svd_1202_2280_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/1202/2280/2280-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1202'
+svd_1204_2282_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1204/2282/2282-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1204'
+svd_123_113_0:
+  age: 18
+  audio_keys:
+  - svd/healthy/female/123/113/113-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '123'
+svd_125_115_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/125/115/115-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '125'
+svd_1320_141_0:
+  age: 41
+  audio_keys:
+  - svd/pathological/male/1320/141/141-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '1320'
+svd_132_125_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/132/125/125-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '132'
+svd_1374_501_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/male/1374/501/501-a_n.wav
+  gender: male
+  label: polyp
+  speaker_id: '1374'
+svd_1381_564_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/female/1381/564/564-a_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '1381'
+svd_138_136_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/138/136/136-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '138'
+svd_140_145_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/female/140/145/145-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '140'
+svd_1430_818_0:
+  age: 72
+  audio_keys:
+  - svd/pathological/male/1430/818/818-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '1430'
+svd_1440_828_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/1440/828/828-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '1440'
+svd_1459_859_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/1459/859/859-a_n.wav
+  gender: female
+  label: polyp
+  speaker_id: '1459'
+svd_1478_884_0:
+  age: 71
+  audio_keys:
+  - svd/pathological/male/1478/884/884-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '1478'
+svd_1480_886_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/1480/886/886-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '1480'
+svd_1494_901_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/female/1494/901/901-a_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '1494'
+svd_1574_1157_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/1574/1157/1157-a_n.wav
+  gender: male
+  label: polyp
+  speaker_id: '1574'
+svd_1617_1229_0:
+  age: 37
+  audio_keys:
+  - svd/pathological/female/1617/1229/1229-a_n.wav
+  - svd/pathological/female/1617/1447/1447-a_n.wav
+  - svd/pathological/female/1617/1274/1274-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '1617'
+svd_1645_1259_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/male/1645/1259/1259-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '1645'
+svd_1652_1265_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1652/1265/1265-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '1652'
+svd_1693_1315_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/male/1693/1315/1315-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '1693'
+svd_1697_1311_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/1697/1311/1311-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '1697'
+svd_1717_1334_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/male/1717/1334/1334-a_n.wav
+  gender: male
+  label: polyp
+  speaker_id: '1717'
+svd_1734_1386_0:
+  age: 68
+  audio_keys:
+  - svd/pathological/male/1734/1386/1386-a_n.wav
+  gender: male
+  label: polyp
+  speaker_id: '1734'
+svd_1755_1404_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/female/1755/1404/1404-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '1755'
+svd_1765_1414_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/1765/1414/1414-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '1765'
+svd_1785_1436_0:
+  age: 65
+  audio_keys:
+  - svd/pathological/female/1785/1436/1436-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '1785'
+svd_18_16_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/18/16/16-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '18'
+svd_1912_1612_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/1912/1612/1612-a_n.wav
+  - svd/healthy/female/1912/1529/1529-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '1912'
+svd_1917_1617_0:
+  age: 58
+  audio_keys:
+  - svd/pathological/male/1917/1617/1617-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '1917'
+svd_1922_1621_0:
+  age: 40
+  audio_keys:
+  - svd/pathological/male/1922/1621/1621-a_n.wav
+  gender: male
+  label: polyp
+  speaker_id: '1922'
+svd_2044_1779_0:
+  age: 79
+  audio_keys:
+  - svd/pathological/female/2044/1779/1779-a_n.wav
+  gender: female
+  label: polyp
+  speaker_id: '2044'
+svd_2115_1890_0:
+  age: 42
+  audio_keys:
+  - svd/pathological/female/2115/1890/1890-a_n.wav
+  gender: female
+  label: polyp
+  speaker_id: '2115'
+svd_2153_1941_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/female/2153/1941/1941-a_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '2153'
+svd_2167_1957_0:
+  age: 42
+  audio_keys:
+  - svd/pathological/female/2167/1957/1957-a_n.wav
+  gender: female
+  label: polyp
+  speaker_id: '2167'
+svd_2189_1978_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/male/2189/1978/1978-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2189'
+svd_2278_2089_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/male/2278/2089/2089-a_n.wav
+  gender: male
+  label: reinkes_edema
+  speaker_id: '2278'
+svd_2281_2098_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/female/2281/2098/2098-a_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '2281'
+svd_2290_2101_0:
+  age: 41
+  audio_keys:
+  - svd/pathological/male/2290/2101/2101-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2290'
+svd_2353_2156_0:
+  age: 33
+  audio_keys:
+  - svd/pathological/male/2353/2156/2156-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2353'
+svd_2371_2193_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/2371/2193/2193-a_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '2371'
+svd_2449_2315_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/female/2449/2315/2315-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '2449'
+svd_24_23_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/female/24/23/23-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '24'
+svd_2538_2404_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/male/2538/2404/2404-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2538'
+svd_2560_2426_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/female/2560/2426/2426-a_n.wav
+  gender: female
+  label: reinkes_edema
+  speaker_id: '2560'
+svd_2569_2435_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/male/2569/2435/2435-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2569'
+svd_2648_2514_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/2648/2514/2514-a_n.wav
+  gender: female
+  label: chronic_laryngitis
+  speaker_id: '2648'
+svd_2655_2521_0:
+  age: 51
+  audio_keys:
+  - svd/pathological/male/2655/2521/2521-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2655'
+svd_2676_2542_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/male/2676/2542/2542-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2676'
+svd_2690_2557_0:
+  age: 43
+  audio_keys:
+  - svd/pathological/male/2690/2557/2557-a_n.wav
+  gender: male
+  label: polyp
+  speaker_id: '2690'
+svd_2691_2555_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/male/2691/2555/2555-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2691'
+svd_2708_2574_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/male/2708/2574/2574-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2708'
+svd_2716_2582_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/2716/2582/2582-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2716'
+svd_2719_2585_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/2719/2585/2585-a_n.wav
+  gender: male
+  label: chronic_laryngitis
+  speaker_id: '2719'
+svd_2_2_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/2/2/2-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '2'
+svd_33_33_0:
+  age: 27
+  audio_keys:
+  - svd/healthy/female/33/33/33-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '33'
+svd_34_34_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/34/34/34-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '34'
+svd_37_37_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/37/37/37-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '37'
+svd_41_41_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/41/41/41-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '41'
+svd_43_43_0:
+  age: 32
+  audio_keys:
+  - svd/healthy/male/43/43/43-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '43'
+svd_44_44_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/44/44/44-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '44'
+svd_4_4_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/4/4/4-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '4'
+svd_53_53_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/53/53/53-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '53'
+svd_57_57_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/57/57/57-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '57'
+svd_608_680_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/608/680/680-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '608'
+svd_60_60_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/male/60/60/60-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '60'
+svd_610_682_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/610/682/682-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '610'
+svd_611_683_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/611/683/683-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '611'
+svd_612_684_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/612/684/684-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '612'
+svd_625_700_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/625/700/700-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '625'
+svd_627_702_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/627/702/702-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '627'
+svd_62_62_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/62/62/62-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '62'
+svd_637_711_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/637/711/711-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '637'
+svd_641_736_0:
+  age: 29
+  audio_keys:
+  - svd/healthy/female/641/736/736-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '641'
+svd_644_732_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/644/732/732-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '644'
+svd_649_745_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/female/649/745/745-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '649'
+svd_650_746_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/female/650/746/746-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '650'
+svd_720_833_0:
+  age: 17
+  audio_keys:
+  - svd/healthy/female/720/833/833-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '720'
+svd_728_840_0:
+  age: 17
+  audio_keys:
+  - svd/healthy/female/728/840/840-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '728'
+svd_734_861_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/734/861/861-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '734'
+svd_741_957_0:
+  age: 34
+  audio_keys:
+  - svd/healthy/male/741/957/957-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '741'
+svd_746_942_0:
+  age: 32
+  audio_keys:
+  - svd/healthy/male/746/942/942-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '746'
+svd_753_948_0:
+  age: 30
+  audio_keys:
+  - svd/healthy/male/753/948/948-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '753'
+svd_770_967_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/male/770/967/967-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '770'
+svd_773_969_0:
+  age: 32
+  audio_keys:
+  - svd/healthy/male/773/969/969-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '773'
+svd_775_971_0:
+  age: 37
+  audio_keys:
+  - svd/healthy/male/775/971/971-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '775'
+svd_781_977_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/male/781/977/977-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '781'
+svd_793_993_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/male/793/993/993-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '793'
+svd_800_1002_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/male/800/1002/1002-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '800'
+svd_819_1020_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/male/819/1020/1020-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '819'
+svd_833_1032_0:
+  age: 37
+  audio_keys:
+  - svd/healthy/male/833/1032/1032-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '833'
+svd_835_1034_0:
+  age: 29
+  audio_keys:
+  - svd/healthy/male/835/1034/1034-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '835'
+svd_836_1059_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/836/1059/1059-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '836'
+svd_841_1064_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/841/1064/1064-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '841'
+svd_843_1066_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/843/1066/1066-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '843'
+svd_848_1070_0:
+  age: 31
+  audio_keys:
+  - svd/healthy/male/848/1070/1070-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '848'
+svd_862_1093_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/male/862/1093/1093-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '862'
+svd_864_1095_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/864/1095/1095-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '864'
+svd_865_1109_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/865/1109/1109-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '865'
+svd_866_1110_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/866/1110/1110-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '866'
+svd_873_1102_0:
+  age: 18
+  audio_keys:
+  - svd/healthy/female/873/1102/1102-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '873'
+svd_879_1106_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/879/1106/1106-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '879'
+svd_885_1124_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/female/885/1124/1124-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '885'
+svd_886_1125_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/886/1125/1125-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '886'
+svd_891_1129_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/891/1129/1129-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '891'
+svd_899_1137_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/female/899/1137/1137-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '899'
+svd_903_1141_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/male/903/1141/1141-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '903'
+svd_907_1155_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/907/1155/1155-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '907'
+svd_910_1146_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/910/1146/1146-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '910'
+svd_921_1172_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/921/1172/1172-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '921'
+svd_930_1178_0:
+  age: 18
+  audio_keys:
+  - svd/healthy/female/930/1178/1178-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '930'
+svd_943_1212_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/943/1212/1212-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '943'
+svd_947_1308_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/male/947/1308/1308-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '947'
+svd_955_1357_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/955/1357/1357-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '955'
+svd_958_1349_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/958/1349/1349-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '958'
+svd_959_1350_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/959/1350/1350-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '959'
+svd_960_1360_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/male/960/1360/1360-a_n.wav
+  gender: male
+  label: normal
+  speaker_id: '960'
+svd_966_1355_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/966/1355/1355-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '966'
+svd_969_1361_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/969/1361/1361-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '969'
+svd_975_1369_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/975/1369/1369-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '975'
+svd_978_1362_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/978/1362/1362-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '978'
+svd_979_1371_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/979/1371/1371-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '979'
+svd_988_1506_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/988/1506/1506-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '988'
+svd_995_1504_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/995/1504/1504-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '995'
+svd_996_1513_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/996/1513/1513-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '996'
+svd_9_17_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/9/17/17-a_n.wav
+  gender: female
+  label: normal
+  speaker_id: '9'

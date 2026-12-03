@@ -4,7 +4,7 @@ from typing import Dict, List, Tuple
 from divr_diagnosis import Diagnosis
 
 from .processed import ProcessedSession, ProcessedDataset
-from .database_plan import BucketCollection
+from .database_plan import BucketCollection, Cup
 
 
 class DatabaseGenerator:
@@ -33,6 +33,9 @@ class DatabaseGenerator:
     We only consider balance of the dataset in terms of sessions and not in terms of files,
     this can result in slight imbalances in data if more sessions are recorded for a given
     pathology.
+
+    Splits are speaker-disjoint: all sessions of a speaker end up in the same split
+    (see __make_speaker_disjoint).
     """
 
     def __init__(
@@ -114,7 +117,75 @@ class DatabaseGenerator:
                 if max_diag["count"] == 0:
                     del sorted_diag_counts[diag_name]
 
+        self.__make_speaker_disjoint(weighted_buckets)
         return weighted_buckets.to_dataset(db_name)
+
+    def __make_speaker_disjoint(self, buckets: BucketCollection) -> None:
+        """
+        Sessions are allocated independently, so sessions of one speaker can land in
+        different splits. Each such speaker is moved to the split that holds most of
+        their sessions (ties: train, test, val). A moved session is swapped with a
+        single-session speaker from the same bucket and target split, preferring one
+        of the same gender and age bracket, so split sizes are kept. If no such
+        speaker exists the session is moved without a swap.
+        """
+        splits = ["train", "test", "val"]
+        cups: Dict[Tuple[str, str], Cup] = {
+            (key, split): getattr(bucket, split)
+            for key, bucket in buckets.items()
+            for split in splits
+        }
+
+        def speaker_locations() -> Dict[str, List[Tuple[str, str]]]:
+            locations: Dict[str, List[Tuple[str, str]]] = {}
+            for (key, split), cup in cups.items():
+                for session in cup.sessions:
+                    locations.setdefault(session.speaker_id, []).append((key, split))
+            return locations
+
+        locations = speaker_locations()
+        for speaker_id in list(locations):
+            speaker_splits = [split for _, split in locations[speaker_id]]
+            if len(set(speaker_splits)) < 2:
+                continue
+            target = max(splits, key=speaker_splits.count)
+            for key, split in list(dict.fromkeys(locations[speaker_id])):
+                if split == target:
+                    continue
+                source_cup = cups[(key, split)]
+                target_cup = cups[(key, target)]
+                for session in [
+                    s for s in source_cup.sessions if s.speaker_id == speaker_id
+                ]:
+                    partner = self.__swap_partner(session, target_cup, locations)
+                    source_cup.sessions.remove(session)
+                    target_cup.sessions.append(session)
+                    if partner is None:
+                        source_cup.occupancy -= 1
+                        target_cup.occupancy += 1
+                    else:
+                        target_cup.sessions.remove(partner)
+                        source_cup.sessions.append(partner)
+                        locations[partner.speaker_id] = [(key, split)]
+            locations[speaker_id] = [(key, target) for key, _ in locations[speaker_id]]
+
+    def __swap_partner(
+        self,
+        session: ProcessedSession,
+        cup: Cup,
+        locations: Dict[str, List[Tuple[str, str]]],
+    ) -> ProcessedSession | None:
+        candidates = [
+            s
+            for s in cup.sessions
+            if s.speaker_id != session.speaker_id and len(locations[s.speaker_id]) == 1
+        ]
+        for candidate in candidates:
+            if candidate.gender == session.gender and self.__age_to_bracket(
+                candidate.age
+            ) == self.__age_to_bracket(session.age):
+                return candidate
+        return candidates[0] if candidates else None
 
     def __to_specific_level(self, sorted_diag_counts: Dict, level: int):
         counts: Dict = {}

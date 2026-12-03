@@ -1,0 +1,2635 @@
+svd_1003_1519_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/1003/1519/1519-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1003'
+svd_1012_1531_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1012/1531/1531-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1012'
+svd_1020_1539_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/1020/1539/1539-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1020'
+svd_1022_1541_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/female/1022/1541/1541-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1022'
+svd_1023_1542_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1023/1542/1542-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1023'
+svd_1032_1586_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/male/1032/1586/1586-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1032'
+svd_1036_1696_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1036/1696/1696-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1036'
+svd_1038_1698_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/1038/1698/1698-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1038'
+svd_1041_1700_0:
+  age: 30
+  audio_keys:
+  - svd/healthy/male/1041/1700/1700-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1041'
+svd_1042_1701_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/1042/1701/1701-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1042'
+svd_1043_1702_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/1043/1702/1702-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1043'
+svd_1047_1706_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/male/1047/1706/1706-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1047'
+svd_1049_1708_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/1049/1708/1708-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1049'
+svd_1054_1725_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1054/1725/1725-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1054'
+svd_1056_1726_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1056/1726/1726-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1056'
+svd_1059_1728_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1059/1728/1728-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1059'
+svd_1061_1730_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/1061/1730/1730-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1061'
+svd_1069_1739_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/female/1069/1739/1739-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1069'
+svd_1071_1838_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1071/1838/1838-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1071'
+svd_1081_1848_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/1081/1848/1848-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1081'
+svd_1082_1849_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/male/1082/1849/1849-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1082'
+svd_1087_1854_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/1087/1854/1854-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1087'
+svd_1089_1856_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1089/1856/1856-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1089'
+svd_1091_1858_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1091/1858/1858-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1091'
+svd_1095_1870_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/female/1095/1870/1870-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1095'
+svd_1096_1871_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/male/1096/1871/1871-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1096'
+svd_1106_1881_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1106/1881/1881-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1106'
+svd_1108_1883_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/1108/1883/1883-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1108'
+svd_1109_1884_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1109/1884/1884-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1109'
+svd_1115_1918_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/male/1115/1918/1918-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1115'
+svd_1120_1923_0:
+  age: 27
+  audio_keys:
+  - svd/healthy/male/1120/1923/1923-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1120'
+svd_1178_2206_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/female/1178/2206/2206-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1178'
+svd_1180_2208_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1180/2208/2208-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1180'
+svd_1182_2210_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1182/2210/2210-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1182'
+svd_1183_2248_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/1183/2248/2248-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1183'
+svd_1186_2251_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/1186/2251/2251-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '1186'
+svd_1191_2256_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1191/2256/2256-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1191'
+svd_1195_2260_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/1195/2260/2260-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1195'
+svd_119_103_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/119/103/103-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '119'
+svd_1201_2279_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/1201/2279/2279-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1201'
+svd_1301_101_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/female/1301/101/101-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1301'
+svd_1303_106_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/male/1303/106/106-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1303'
+svd_1306_109_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/male/1306/109/109-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1306'
+svd_1309_118_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/male/1309/118/118-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1309'
+svd_1312_120_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1312/120/120-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1312'
+svd_131_124_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/131/124/124-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '131'
+svd_1320_141_0:
+  age: 41
+  audio_keys:
+  - svd/pathological/male/1320/141/141-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1320'
+svd_1321_142_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/female/1321/142/142-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1321'
+svd_1323_144_0:
+  age: 21
+  audio_keys:
+  - svd/pathological/female/1323/144/144-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1323'
+svd_1324_146_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/male/1324/146/146-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1324'
+svd_132_125_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/132/125/125-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '132'
+svd_1344_358_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/male/1344/358/358-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1344'
+svd_1353_368_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/female/1353/368/368-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1353'
+svd_1364_492_0:
+  age: 73
+  audio_keys:
+  - svd/pathological/male/1364/492/492-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1364'
+svd_1366_494_0:
+  age: 30
+  audio_keys:
+  - svd/pathological/female/1366/494/494-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1366'
+svd_1368_497_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/male/1368/497/497-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1368'
+svd_136_134_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/136/134/134-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '136'
+svd_1374_501_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/male/1374/501/501-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1374'
+svd_1376_561_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/female/1376/561/561-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1376'
+svd_1381_564_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/female/1381/564/564-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1381'
+svd_1384_628_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/1384/628/628-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1384'
+svd_1388_631_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/1388/631/631-phrase.wav
+  gender: male
+  label: functional_dysphonia
+  speaker_id: '1388'
+svd_138_136_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/138/136/136-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '138'
+svd_1390_633_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/female/1390/633/633-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1390'
+svd_1392_665_0:
+  age: 68
+  audio_keys:
+  - svd/pathological/female/1392/665/665-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1392'
+svd_1398_671_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/female/1398/671/671-phrase.wav
+  - svd/pathological/female/1398/879/879-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1398'
+svd_1406_714_0:
+  age: 71
+  audio_keys:
+  - svd/pathological/male/1406/714/714-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1406'
+svd_1408_716_0:
+  age: 43
+  audio_keys:
+  - svd/pathological/female/1408/716/716-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1408'
+svd_1413_721_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/female/1413/721/721-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1413'
+svd_1417_724_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/female/1417/724/724-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1417'
+svd_1421_729_0:
+  age: 36
+  audio_keys:
+  - svd/pathological/female/1421/729/729-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1421'
+svd_1423_731_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/male/1423/731/731-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1423'
+svd_1430_818_0:
+  age: 72
+  audio_keys:
+  - svd/pathological/male/1430/818/818-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1430'
+svd_1447_848_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/1447/848/848-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1447'
+svd_1451_853_0:
+  age: 32
+  audio_keys:
+  - svd/pathological/female/1451/853/853-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1451'
+svd_1459_859_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/1459/859/859-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1459'
+svd_1461_868_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1461/868/868-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1461'
+svd_1468_872_0:
+  age: 40
+  audio_keys:
+  - svd/pathological/female/1468/872/872-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1468'
+svd_1472_876_0:
+  age: 73
+  audio_keys:
+  - svd/pathological/male/1472/876/876-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1472'
+svd_1473_880_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/female/1473/880/880-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1473'
+svd_1475_1721_0:
+  age: 58
+  audio_keys:
+  - svd/pathological/female/1475/1721/1721-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1475'
+svd_1478_884_0:
+  age: 71
+  audio_keys:
+  - svd/pathological/male/1478/884/884-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1478'
+svd_1479_885_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/1479/885/885-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1479'
+svd_1480_886_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/1480/886/886-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '1480'
+svd_1488_893_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/female/1488/893/893-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1488'
+svd_1495_1163_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/male/1495/1163/1163-phrase.wav
+  - svd/pathological/male/1495/902/902-phrase.wav
+  - svd/pathological/male/1495/918/918-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1495'
+svd_1497_1243_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/1497/1243/1243-phrase.wav
+  - svd/pathological/male/1497/903/903-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1497'
+svd_1501_909_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1501/909/909-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1501'
+svd_1518_926_0:
+  age: 21
+  audio_keys:
+  - svd/pathological/female/1518/926/926-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1518'
+svd_1519_927_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/male/1519/927/927-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1519'
+svd_1523_931_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/female/1523/931/931-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '1523'
+svd_1532_940_0:
+  age: 38
+  audio_keys:
+  - svd/pathological/male/1532/940/940-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1532'
+svd_1536_1040_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/female/1536/1040/1040-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1536'
+svd_1537_1041_0:
+  age: 23
+  audio_keys:
+  - svd/pathological/female/1537/1041/1041-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1537'
+svd_1538_1042_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/male/1538/1042/1042-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1538'
+svd_1544_1048_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/male/1544/1048/1048-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1544'
+svd_1551_1053_0:
+  age: 37
+  audio_keys:
+  - svd/pathological/female/1551/1053/1053-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1551'
+svd_1562_1088_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/female/1562/1088/1088-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1562'
+svd_1564_1302_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/female/1564/1302/1302-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1564'
+svd_1574_1157_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/1574/1157/1157-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1574'
+svd_1596_1200_0:
+  age: 44
+  audio_keys:
+  - svd/pathological/female/1596/1200/1200-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1596'
+svd_1600_1203_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/female/1600/1203/1203-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1600'
+svd_1602_1205_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/male/1602/1205/1205-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1602'
+svd_1608_1220_0:
+  age: 76
+  audio_keys:
+  - svd/pathological/male/1608/1220/1220-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1608'
+svd_1613_1225_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/male/1613/1225/1225-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1613'
+svd_1627_1240_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/female/1627/1240/1240-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1627'
+svd_1630_1242_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/1630/1242/1242-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1630'
+svd_1642_1256_0:
+  age: 40
+  audio_keys:
+  - svd/pathological/female/1642/1256/1256-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1642'
+svd_1645_1259_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/male/1645/1259/1259-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1645'
+svd_1652_1265_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1652/1265/1265-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '1652'
+svd_1658_1272_0:
+  age: 27
+  audio_keys:
+  - svd/pathological/female/1658/1272/1272-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1658'
+svd_1673_1285_0:
+  age: 64
+  audio_keys:
+  - svd/pathological/male/1673/1285/1285-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1673'
+svd_1676_1291_0:
+  age: 71
+  audio_keys:
+  - svd/pathological/male/1676/1291/1291-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1676'
+svd_1679_1294_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/female/1679/1294/1294-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1679'
+svd_1682_1297_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/male/1682/1297/1297-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1682'
+svd_1686_1301_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/1686/1301/1301-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1686'
+svd_1689_1304_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/male/1689/1304/1304-phrase.wav
+  - svd/pathological/male/1689/1466/1466-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1689'
+svd_1690_1305_0:
+  age: 65
+  audio_keys:
+  - svd/pathological/male/1690/1305/1305-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1690'
+svd_1691_1306_0:
+  age: 48
+  audio_keys:
+  - svd/pathological/female/1691/1306/1306-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1691'
+svd_1693_1315_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/male/1693/1315/1315-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '1693'
+svd_16_14_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/16/14/14-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '16'
+svd_1712_1327_0:
+  age: 36
+  audio_keys:
+  - svd/pathological/female/1712/1327/1327-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1712'
+svd_1722_1337_0:
+  age: 41
+  audio_keys:
+  - svd/pathological/female/1722/1337/1337-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1722'
+svd_1726_1378_0:
+  age: 22
+  audio_keys:
+  - svd/pathological/female/1726/1378/1378-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1726'
+svd_1727_1608_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/female/1727/1608/1608-phrase.wav
+  - svd/pathological/female/1727/1379/1379-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1727'
+svd_1736_1387_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/male/1736/1387/1387-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1736'
+svd_1741_1433_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/male/1741/1433/1433-phrase.wav
+  - svd/pathological/male/1741/1389/1389-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1741'
+svd_1751_1399_0:
+  age: 72
+  audio_keys:
+  - svd/pathological/male/1751/1399/1399-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1751'
+svd_1755_1404_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/female/1755/1404/1404-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '1755'
+svd_1758_1407_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/female/1758/1407/1407-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1758'
+svd_1768_2503_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/male/1768/2503/2503-phrase.wav
+  - svd/pathological/male/1768/1487/1487-phrase.wav
+  - svd/pathological/male/1768/1416/1416-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1768'
+svd_1773_1425_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/male/1773/1425/1425-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1773'
+svd_1782_1441_0:
+  age: 36
+  audio_keys:
+  - svd/pathological/female/1782/1441/1441-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1782'
+svd_1801_1453_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/female/1801/1453/1453-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1801'
+svd_1824_1476_0:
+  age: 42
+  audio_keys:
+  - svd/pathological/female/1824/1476/1476-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1824'
+svd_1827_1479_0:
+  age: 33
+  audio_keys:
+  - svd/pathological/female/1827/1479/1479-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1827'
+svd_1828_1482_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/female/1828/1482/1482-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1828'
+svd_1838_1492_0:
+  age: 41
+  audio_keys:
+  - svd/pathological/male/1838/1492/1492-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1838'
+svd_1851_1545_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/male/1851/1545/1545-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1851'
+svd_1856_1549_0:
+  age: 42
+  audio_keys:
+  - svd/pathological/male/1856/1549/1549-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1856'
+svd_1861_1552_0:
+  age: 29
+  audio_keys:
+  - svd/pathological/female/1861/1552/1552-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1861'
+svd_1867_1560_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/male/1867/1560/1560-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1867'
+svd_1875_1568_0:
+  age: 43
+  audio_keys:
+  - svd/pathological/male/1875/1568/1568-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1875'
+svd_1878_1571_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/female/1878/1571/1571-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1878'
+svd_1880_1574_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/female/1880/1574/1574-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1880'
+svd_1896_1596_0:
+  age: 21
+  audio_keys:
+  - svd/pathological/female/1896/1596/1596-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1896'
+svd_18_16_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/18/16/16-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '18'
+svd_1902_1601_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/male/1902/1601/1601-phrase.wav
+  - svd/pathological/male/1902/1662/1662-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1902'
+svd_1910_1610_0:
+  age: 44
+  audio_keys:
+  - svd/pathological/female/1910/1610/1610-phrase.wav
+  - svd/pathological/female/1910/1658/1658-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '1910'
+svd_1912_1612_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/1912/1612/1612-phrase.wav
+  - svd/healthy/female/1912/1529/1529-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '1912'
+svd_1924_1625_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/male/1924/1625/1625-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1924'
+svd_1941_1647_0:
+  age: 65
+  audio_keys:
+  - svd/pathological/male/1941/1647/1647-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1941'
+svd_1951_1651_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/male/1951/1651/1651-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1951'
+svd_1953_1653_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/male/1953/1653/1653-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1953'
+svd_1954_1654_0:
+  age: 65
+  audio_keys:
+  - svd/pathological/male/1954/1654/1654-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1954'
+svd_1959_1993_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/female/1959/1993/1993-phrase.wav
+  - svd/pathological/female/1959/1659/1659-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1959'
+svd_1965_1663_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/female/1965/1663/1663-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1965'
+svd_1969_1670_0:
+  age: 58
+  audio_keys:
+  - svd/pathological/male/1969/1670/1670-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1969'
+svd_1973_1673_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/1973/1673/1673-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1973'
+svd_1983_1684_0:
+  age: 40
+  audio_keys:
+  - svd/pathological/male/1983/1684/1684-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1983'
+svd_1984_1685_0:
+  age: 51
+  audio_keys:
+  - svd/pathological/female/1984/1685/1685-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '1984'
+svd_1989_1690_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/female/1989/1690/1690-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '1989'
+svd_1992_1693_0:
+  age: 71
+  audio_keys:
+  - svd/pathological/male/1992/1693/1693-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '1992'
+svd_19_26_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/female/19/26/26-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '19'
+svd_2002_1718_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/2002/1718/1718-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2002'
+svd_2005_1741_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/male/2005/1741/1741-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2005'
+svd_2009_1745_0:
+  age: 27
+  audio_keys:
+  - svd/pathological/female/2009/1745/1745-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2009'
+svd_2022_1866_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/female/2022/1866/1866-phrase.wav
+  - svd/pathological/female/2022/1758/1758-phrase.wav
+  - svd/pathological/female/2022/2477/2477-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2022'
+svd_2045_1781_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/female/2045/1781/1781-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2045'
+svd_2049_1783_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/male/2049/1783/1783-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2049'
+svd_2053_1788_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/female/2053/1788/1788-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2053'
+svd_2054_1789_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/2054/1789/1789-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2054'
+svd_2062_1799_0:
+  age: 68
+  audio_keys:
+  - svd/pathological/female/2062/1799/1799-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2062'
+svd_2080_1813_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/female/2080/1813/1813-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2080'
+svd_2091_1826_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/female/2091/1826/1826-phrase.wav
+  - svd/pathological/female/2091/1835/1835-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2091'
+svd_2098_1831_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/female/2098/1831/1831-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2098'
+svd_20_19_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/20/19/19-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '20'
+svd_2100_1832_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/2100/1832/1832-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2100'
+svd_2111_1887_0:
+  age: 31
+  audio_keys:
+  - svd/pathological/female/2111/1887/1887-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2111'
+svd_2116_1891_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/female/2116/1891/1891-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2116'
+svd_2129_1906_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/female/2129/1906/1906-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2129'
+svd_2142_1928_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/female/2142/1928/1928-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2142'
+svd_2145_1934_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/male/2145/1934/1934-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2145'
+svd_2146_1731_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/2146/1731/1731-phrase.wav
+  - svd/pathological/female/2146/1935/1935-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '2146'
+svd_2147_1936_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/female/2147/1936/1936-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2147'
+svd_2152_1940_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/female/2152/1940/1940-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '2152'
+svd_2159_1948_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/male/2159/1948/1948-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2159'
+svd_2189_1978_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/male/2189/1978/1978-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2189'
+svd_2192_1982_0:
+  age: 36
+  audio_keys:
+  - svd/pathological/female/2192/1982/1982-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2192'
+svd_2193_1983_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/female/2193/1983/1983-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2193'
+svd_2199_1989_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/female/2199/1989/1989-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2199'
+svd_2201_1990_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/female/2201/1990/1990-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2201'
+svd_2208_1999_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/male/2208/1999/1999-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2208'
+svd_2217_2008_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/female/2217/2008/2008-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2217'
+svd_2245_2056_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/female/2245/2056/2056-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2245'
+svd_2251_2062_0:
+  age: 28
+  audio_keys:
+  - svd/pathological/female/2251/2062/2062-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2251'
+svd_2256_2067_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/female/2256/2067/2067-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2256'
+svd_2257_2068_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/male/2257/2068/2068-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2257'
+svd_2263_2071_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/female/2263/2071/2071-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2263'
+svd_2276_2085_0:
+  age: 38
+  audio_keys:
+  - svd/pathological/female/2276/2085/2085-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2276'
+svd_2283_2097_0:
+  age: 30
+  audio_keys:
+  - svd/pathological/female/2283/2097/2097-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '2283'
+svd_2284_2093_0:
+  age: 31
+  audio_keys:
+  - svd/pathological/female/2284/2093/2093-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2284'
+svd_2293_2104_0:
+  age: 40
+  audio_keys:
+  - svd/pathological/female/2293/2104/2104-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2293'
+svd_2301_2112_0:
+  age: 40
+  audio_keys:
+  - svd/pathological/female/2301/2112/2112-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2301'
+svd_2305_2115_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/female/2305/2115/2115-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2305'
+svd_2307_2117_0:
+  age: 51
+  audio_keys:
+  - svd/pathological/female/2307/2117/2117-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2307'
+svd_2317_2128_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/female/2317/2128/2128-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '2317'
+svd_2319_2130_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/female/2319/2130/2130-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2319'
+svd_2323_2134_0:
+  age: 27
+  audio_keys:
+  - svd/pathological/female/2323/2134/2134-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2323'
+svd_2332_2592_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/2332/2592/2592-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2332'
+svd_2342_2145_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/male/2342/2145/2145-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2342'
+svd_2344_2147_0:
+  age: 41
+  audio_keys:
+  - svd/pathological/female/2344/2147/2147-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2344'
+svd_2353_2156_0:
+  age: 33
+  audio_keys:
+  - svd/pathological/male/2353/2156/2156-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2353'
+svd_2354_2157_0:
+  age: 58
+  audio_keys:
+  - svd/pathological/male/2354/2157/2157-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2354'
+svd_2360_2183_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/male/2360/2183/2183-phrase.wav
+  - svd/pathological/male/2360/2437/2437-phrase.wav
+  - svd/pathological/male/2360/2494/2494-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2360'
+svd_2369_2192_0:
+  age: 76
+  audio_keys:
+  - svd/pathological/male/2369/2192/2192-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2369'
+svd_2371_2193_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/2371/2193/2193-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2371'
+svd_2376_2215_0:
+  age: 34
+  audio_keys:
+  - svd/pathological/female/2376/2215/2215-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2376'
+svd_2379_2218_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/female/2379/2218/2218-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2379'
+svd_2380_2219_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/2380/2219/2219-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2380'
+svd_2383_2221_0:
+  age: 29
+  audio_keys:
+  - svd/pathological/female/2383/2221/2221-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2383'
+svd_2384_2223_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/female/2384/2223/2223-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2384'
+svd_2389_2232_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/male/2389/2232/2232-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2389'
+svd_2391_2229_0:
+  age: 24
+  audio_keys:
+  - svd/pathological/female/2391/2229/2229-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2391'
+svd_2392_2230_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/male/2392/2230/2230-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2392'
+svd_2397_2237_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/female/2397/2237/2237-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2397'
+svd_23_22_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/23/22/22-phrase.wav
+  - svd/healthy/female/23/1359/1359-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '23'
+svd_2406_2245_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/female/2406/2245/2245-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2406'
+svd_2413_2269_0:
+  age: 29
+  audio_keys:
+  - svd/pathological/female/2413/2269/2269-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2413'
+svd_2426_2292_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/female/2426/2292/2292-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2426'
+svd_2434_2300_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/female/2434/2300/2300-phrase.wav
+  - svd/pathological/female/2434/2518/2518-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2434'
+svd_2436_2302_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/2436/2302/2302-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2436'
+svd_2440_2306_0:
+  age: 38
+  audio_keys:
+  - svd/pathological/male/2440/2306/2306-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2440'
+svd_2442_2308_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/female/2442/2308/2308-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2442'
+svd_2443_2309_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/female/2443/2309/2309-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2443'
+svd_2447_2314_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/male/2447/2314/2314-phrase.wav
+  gender: male
+  label: functional_dysphonia
+  speaker_id: '2447'
+svd_2451_2317_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/female/2451/2317/2317-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2451'
+svd_2459_2325_0:
+  age: 71
+  audio_keys:
+  - svd/pathological/male/2459/2325/2325-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2459'
+svd_2461_2327_0:
+  age: 60
+  audio_keys:
+  - svd/pathological/male/2461/2327/2327-phrase.wav
+  gender: male
+  label: functional_dysphonia
+  speaker_id: '2461'
+svd_2466_2332_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/male/2466/2332/2332-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2466'
+svd_2476_2342_0:
+  age: 65
+  audio_keys:
+  - svd/pathological/male/2476/2342/2342-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2476'
+svd_2477_2343_0:
+  age: 75
+  audio_keys:
+  - svd/pathological/male/2477/2343/2343-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2477'
+svd_24_23_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/female/24/23/23-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '24'
+svd_2502_2368_0:
+  age: 34
+  audio_keys:
+  - svd/pathological/male/2502/2368/2368-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2502'
+svd_2503_2369_0:
+  age: 65
+  audio_keys:
+  - svd/pathological/female/2503/2369/2369-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2503'
+svd_2504_2370_0:
+  age: 48
+  audio_keys:
+  - svd/pathological/female/2504/2370/2370-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '2504'
+svd_2506_2372_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/female/2506/2372/2372-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2506'
+svd_2509_2375_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/female/2509/2375/2375-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2509'
+svd_2510_2376_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/male/2510/2376/2376-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2510'
+svd_2511_2377_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/male/2511/2377/2377-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2511'
+svd_2514_2380_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/male/2514/2380/2380-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2514'
+svd_2524_2390_0:
+  age: 72
+  audio_keys:
+  - svd/pathological/male/2524/2390/2390-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2524'
+svd_2527_2393_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/male/2527/2393/2393-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2527'
+svd_2536_2402_0:
+  age: 71
+  audio_keys:
+  - svd/pathological/male/2536/2402/2402-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2536'
+svd_2537_2403_0:
+  age: 70
+  audio_keys:
+  - svd/pathological/male/2537/2403/2403-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2537'
+svd_2552_2418_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/male/2552/2418/2418-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2552'
+svd_2557_2423_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/female/2557/2423/2423-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2557'
+svd_2560_2426_0:
+  age: 45
+  audio_keys:
+  - svd/pathological/female/2560/2426/2426-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2560'
+svd_2577_2443_0:
+  age: 50
+  audio_keys:
+  - svd/pathological/male/2577/2443/2443-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2577'
+svd_2579_2445_0:
+  age: 53
+  audio_keys:
+  - svd/pathological/female/2579/2445/2445-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2579'
+svd_2585_2451_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/female/2585/2451/2451-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2585'
+svd_2593_2459_0:
+  age: 56
+  audio_keys:
+  - svd/pathological/female/2593/2459/2459-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2593'
+svd_2594_2460_0:
+  age: 57
+  audio_keys:
+  - svd/pathological/female/2594/2460/2460-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2594'
+svd_2608_2474_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/male/2608/2474/2474-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2608'
+svd_2610_2476_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/female/2610/2476/2476-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2610'
+svd_2614_2480_0:
+  age: 46
+  audio_keys:
+  - svd/pathological/female/2614/2480/2480-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2614'
+svd_2615_2481_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/2615/2481/2481-phrase.wav
+  gender: male
+  label: functional_dysphonia
+  speaker_id: '2615'
+svd_2630_2496_0:
+  age: 61
+  audio_keys:
+  - svd/pathological/female/2630/2496/2496-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2630'
+svd_2631_2497_0:
+  age: 28
+  audio_keys:
+  - svd/pathological/male/2631/2497/2497-phrase.wav
+  gender: male
+  label: functional_dysphonia
+  speaker_id: '2631'
+svd_2633_2499_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/2633/2499/2499-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2633'
+svd_2641_2507_0:
+  age: 38
+  audio_keys:
+  - svd/pathological/female/2641/2507/2507-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2641'
+svd_2643_2509_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/female/2643/2509/2509-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2643'
+svd_2644_2510_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/female/2644/2510/2510-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '2644'
+svd_2645_2511_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/male/2645/2511/2511-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2645'
+svd_2648_2514_0:
+  age: 49
+  audio_keys:
+  - svd/pathological/female/2648/2514/2514-phrase.wav
+  gender: female
+  label: laryngitis
+  speaker_id: '2648'
+svd_2653_2519_0:
+  age: 55
+  audio_keys:
+  - svd/pathological/male/2653/2519/2519-phrase.wav
+  - svd/pathological/male/2653/2586/2586-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2653'
+svd_2655_2521_0:
+  age: 51
+  audio_keys:
+  - svd/pathological/male/2655/2521/2521-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2655'
+svd_2658_2524_0:
+  age: 40
+  audio_keys:
+  - svd/pathological/male/2658/2524/2524-phrase.wav
+  gender: male
+  label: functional_dysphonia
+  speaker_id: '2658'
+svd_2659_2525_0:
+  age: 70
+  audio_keys:
+  - svd/pathological/male/2659/2525/2525-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2659'
+svd_2662_2528_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/female/2662/2528/2528-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2662'
+svd_2666_2532_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/2666/2532/2532-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '2666'
+svd_2669_2535_0:
+  age: 64
+  audio_keys:
+  - svd/pathological/female/2669/2535/2535-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2669'
+svd_2675_2541_0:
+  age: 62
+  audio_keys:
+  - svd/pathological/male/2675/2541/2541-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2675'
+svd_2676_2542_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/male/2676/2542/2542-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2676'
+svd_2679_2545_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/female/2679/2545/2545-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2679'
+svd_2683_2549_0:
+  age: 64
+  audio_keys:
+  - svd/pathological/male/2683/2549/2549-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2683'
+svd_2689_2556_0:
+  age: 63
+  audio_keys:
+  - svd/pathological/male/2689/2556/2556-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2689'
+svd_2691_2555_0:
+  age: 52
+  audio_keys:
+  - svd/pathological/male/2691/2555/2555-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2691'
+svd_2696_2562_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/female/2696/2562/2562-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2696'
+svd_2699_2565_0:
+  age: 66
+  audio_keys:
+  - svd/pathological/female/2699/2565/2565-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2699'
+svd_2702_2568_0:
+  age: 67
+  audio_keys:
+  - svd/pathological/male/2702/2568/2568-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2702'
+svd_2704_2570_0:
+  age: 54
+  audio_keys:
+  - svd/pathological/male/2704/2570/2570-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2704'
+svd_2708_2574_0:
+  age: 69
+  audio_keys:
+  - svd/pathological/male/2708/2574/2574-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2708'
+svd_2711_2577_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/female/2711/2577/2577-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2711'
+svd_2714_2580_0:
+  age: 39
+  audio_keys:
+  - svd/pathological/male/2714/2580/2580-phrase.wav
+  gender: male
+  label: unclassified
+  speaker_id: '2714'
+svd_2721_2587_0:
+  age: 47
+  audio_keys:
+  - svd/pathological/female/2721/2587/2587-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2721'
+svd_2727_2601_0:
+  age: 64
+  audio_keys:
+  - svd/pathological/female/2727/2601/2601-phrase.wav
+  gender: female
+  label: functional_dysphonia
+  speaker_id: '2727'
+svd_2731_2605_0:
+  age: 59
+  audio_keys:
+  - svd/pathological/male/2731/2605/2605-phrase.wav
+  gender: male
+  label: laryngitis
+  speaker_id: '2731'
+svd_2732_2606_0:
+  age: 35
+  audio_keys:
+  - svd/pathological/female/2732/2606/2606-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2732'
+svd_2733_2607_0:
+  age: 26
+  audio_keys:
+  - svd/pathological/female/2733/2607/2607-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '2733'
+svd_34_34_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/34/34/34-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '34'
+svd_37_37_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/37/37/37-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '37'
+svd_39_39_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/39/39/39-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '39'
+svd_41_41_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/41/41/41-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '41'
+svd_43_43_0:
+  age: 32
+  audio_keys:
+  - svd/healthy/male/43/43/43-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '43'
+svd_44_44_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/44/44/44-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '44'
+svd_4_4_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/4/4/4-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '4'
+svd_53_53_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/male/53/53/53-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '53'
+svd_56_56_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/56/56/56-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '56'
+svd_608_680_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/608/680/680-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '608'
+svd_60_60_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/male/60/60/60-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '60'
+svd_613_685_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/613/685/685-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '613'
+svd_614_686_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/614/686/686-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '614'
+svd_617_689_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/617/689/689-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '617'
+svd_621_696_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/621/696/696-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '621'
+svd_622_697_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/622/697/697-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '622'
+svd_623_698_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/623/698/698-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '623'
+svd_625_700_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/625/700/700-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '625'
+svd_627_702_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/627/702/702-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '627'
+svd_62_62_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/62/62/62-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '62'
+svd_635_709_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/female/635/709/709-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '635'
+svd_636_710_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/636/710/710-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '636'
+svd_637_711_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/637/711/711-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '637'
+svd_641_736_0:
+  age: 29
+  audio_keys:
+  - svd/healthy/female/641/736/736-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '641'
+svd_642_737_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/642/737/737-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '642'
+svd_644_732_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/644/732/732-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '644'
+svd_64_567_0:
+  age: 65
+  audio_keys:
+  - svd/pathological/female/64/567/567-phrase.wav
+  - svd/pathological/female/64/127/127-phrase.wav
+  - svd/healthy/female/64/64/64-phrase.wav
+  gender: female
+  label: unclassified
+  speaker_id: '64'
+svd_650_746_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/female/650/746/746-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '650'
+svd_720_833_0:
+  age: 17
+  audio_keys:
+  - svd/healthy/female/720/833/833-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '720'
+svd_723_836_0:
+  age: 17
+  audio_keys:
+  - svd/healthy/female/723/836/836-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '723'
+svd_728_840_0:
+  age: 17
+  audio_keys:
+  - svd/healthy/female/728/840/840-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '728'
+svd_741_957_0:
+  age: 34
+  audio_keys:
+  - svd/healthy/male/741/957/957-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '741'
+svd_746_942_0:
+  age: 32
+  audio_keys:
+  - svd/healthy/male/746/942/942-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '746'
+svd_753_948_0:
+  age: 30
+  audio_keys:
+  - svd/healthy/male/753/948/948-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '753'
+svd_770_967_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/male/770/967/967-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '770'
+svd_773_969_0:
+  age: 32
+  audio_keys:
+  - svd/healthy/male/773/969/969-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '773'
+svd_775_971_0:
+  age: 37
+  audio_keys:
+  - svd/healthy/male/775/971/971-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '775'
+svd_793_993_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/male/793/993/993-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '793'
+svd_800_1002_0:
+  age: 25
+  audio_keys:
+  - svd/healthy/male/800/1002/1002-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '800'
+svd_833_1032_0:
+  age: 37
+  audio_keys:
+  - svd/healthy/male/833/1032/1032-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '833'
+svd_841_1064_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/841/1064/1064-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '841'
+svd_843_1066_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/843/1066/1066-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '843'
+svd_848_1070_0:
+  age: 31
+  audio_keys:
+  - svd/healthy/male/848/1070/1070-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '848'
+svd_862_1093_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/male/862/1093/1093-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '862'
+svd_873_1102_0:
+  age: 18
+  audio_keys:
+  - svd/healthy/female/873/1102/1102-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '873'
+svd_877_1104_0:
+  age: 18
+  audio_keys:
+  - svd/healthy/female/877/1104/1104-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '877'
+svd_879_1106_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/879/1106/1106-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '879'
+svd_885_1124_0:
+  age: 24
+  audio_keys:
+  - svd/healthy/female/885/1124/1124-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '885'
+svd_886_1125_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/male/886/1125/1125-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '886'
+svd_889_1127_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/889/1127/1127-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '889'
+svd_890_1128_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/890/1128/1128-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '890'
+svd_893_1131_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/893/1131/1131-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '893'
+svd_895_1135_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/895/1135/1135-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '895'
+svd_896_1133_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/896/1133/1133-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '896'
+svd_897_1134_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/897/1134/1134-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '897'
+svd_907_1155_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/male/907/1155/1155-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '907'
+svd_909_1145_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/909/1145/1145-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '909'
+svd_928_1177_0:
+  age: 27
+  audio_keys:
+  - svd/healthy/female/928/1177/1177-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '928'
+svd_931_1179_0:
+  age: 17
+  audio_keys:
+  - svd/healthy/female/931/1179/1179-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '931'
+svd_933_1180_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/female/933/1180/1180-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '933'
+svd_943_1212_0:
+  age: 22
+  audio_keys:
+  - svd/healthy/female/943/1212/1212-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '943'
+svd_947_1308_0:
+  age: 28
+  audio_keys:
+  - svd/healthy/male/947/1308/1308-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '947'
+svd_948_1320_0:
+  age: 19
+  audio_keys:
+  - svd/healthy/female/948/1320/1320-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '948'
+svd_956_1358_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/male/956/1358/1358-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '956'
+svd_960_1360_0:
+  age: 26
+  audio_keys:
+  - svd/healthy/male/960/1360/1360-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '960'
+svd_961_1351_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/961/1351/1351-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '961'
+svd_966_1355_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/966/1355/1355-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '966'
+svd_969_1361_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/969/1361/1361-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '969'
+svd_979_1371_0:
+  age: 21
+  audio_keys:
+  - svd/healthy/female/979/1371/1371-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '979'
+svd_987_1522_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/male/987/1522/1522-phrase.wav
+  gender: male
+  label: normal
+  speaker_id: '987'
+svd_988_1506_0:
+  age: 23
+  audio_keys:
+  - svd/healthy/female/988/1506/1506-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '988'
+svd_991_1509_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/991/1509/1509-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '991'
+svd_995_1504_0:
+  age: 20
+  audio_keys:
+  - svd/healthy/female/995/1504/1504-phrase.wav
+  gender: female
+  label: normal
+  speaker_id: '995'

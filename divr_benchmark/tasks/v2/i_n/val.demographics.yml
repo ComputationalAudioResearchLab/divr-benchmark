@@ -1,0 +1,116 @@
+functional_dysphonia:
+  female:
+    age_stats:
+      max: 66
+      mean: 50.90909090909091
+      min: 35
+      std: 9.669069711761782
+    total: 11
+  male:
+    age_stats:
+      max: 66
+      mean: 66
+      min: 66
+      std: null
+    total: 1
+hyperfunctional_dysphonia:
+  female:
+    age_stats:
+      max: 59
+      mean: 40
+      min: 25
+      std: 10.313825672368134
+    total: 17
+laryngitis:
+  female:
+    age_stats:
+      max: 68
+      mean: 50
+      min: 32
+      std: 25.45584412271571
+    total: 2
+  male:
+    age_stats:
+      max: 60
+      mean: 54.5
+      min: 50
+      std: 4.123105625617661
+    total: 4
+leukoplakia:
+  male:
+    age_stats:
+      max: 68
+      mean: 53.333333333333336
+      min: 32
+      std: 13.00256384974389
+    total: 6
+normal:
+  female:
+    age_stats:
+      max: 28
+      mean: 22.2
+      min: 20
+      std: 2.3733211036908783
+    total: 50
+  male:
+    age_stats:
+      max: 28
+      mean: 22.833333333333332
+      min: 20
+      std: 2.7247463045653304
+    total: 12
+psychogenic_dysphonia:
+  female:
+    age_stats:
+      max: 65
+      mean: 49
+      min: 39
+      std: 9.186947262284681
+    total: 6
+recurrent_paralysis:
+  female:
+    age_stats:
+      max: 69
+      mean: 57.46666666666667
+      min: 45
+      std: 7.434155410446211
+    total: 15
+  male:
+    age_stats:
+      max: 75
+      mean: 71.33333333333333
+      min: 69
+      std: 3.2145502536643185
+    total: 3
+reinkes_edema:
+  female:
+    age_stats:
+      max: 67
+      mean: 49.6
+      min: 41
+      std: 10.13903348450926
+    total: 5
+spasmodic_dysphonia:
+  female:
+    age_stats:
+      max: 47
+      mean: 47
+      min: 47
+      std: null
+    total: 1
+vocal_fold_carcinoma:
+  male:
+    age_stats:
+      max: 66
+      mean: 54.5
+      min: 43
+      std: 16.263455967290593
+    total: 2
+vocal_fold_polyp:
+  male:
+    age_stats:
+      max: 56
+      mean: 49.333333333333336
+      min: 42
+      std: 7.023769168568492
+    total: 3

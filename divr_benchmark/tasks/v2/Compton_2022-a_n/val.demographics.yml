@@ -1,0 +1,46 @@
+chronic_laryngitis:
+  female:
+    age_stats:
+      max: 59
+      mean: 47.142857142857146
+      min: 30
+      std: 11.393398255547982
+    total: 7
+  male:
+    age_stats:
+      max: 66
+      mean: 56.1
+      min: 45
+      std: 6.951418720104711
+    total: 10
+normal:
+  female:
+    age_stats:
+      max: 29
+      mean: 21.92
+      min: 20
+      std: 2.2391689420453313
+    total: 50
+  male:
+    age_stats:
+      max: 29
+      mean: 23.666666666666668
+      min: 20
+      std: 3.2286595398465945
+    total: 12
+polyp:
+  male:
+    age_stats:
+      max: 58
+      mean: 54
+      min: 50
+      std: 5.656854249492381
+    total: 2
+reinkes_edema:
+  female:
+    age_stats:
+      max: 68
+      mean: 49.333333333333336
+      min: 41
+      std: 10.053191864610298
+    total: 6

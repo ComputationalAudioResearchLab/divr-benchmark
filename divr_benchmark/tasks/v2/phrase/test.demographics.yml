@@ -1,0 +1,151 @@
+functional_dysphonia:
+  female:
+    age_stats:
+      max: 66
+      mean: 46.92857142857143
+      min: 20
+      std: 13.527546174177543
+    total: 14
+  male:
+    age_stats:
+      max: 68
+      mean: 56.4
+      min: 36
+      std: 12.095453691366851
+    total: 5
+hyperfunctional_dysphonia:
+  female:
+    age_stats:
+      max: 62
+      mean: 39.205882352941174
+      min: 21
+      std: 12.132549288099513
+    total: 34
+  male:
+    age_stats:
+      max: 51
+      mean: 51
+      min: 51
+      std: null
+    total: 1
+laryngitis:
+  female:
+    age_stats:
+      max: 69
+      mean: 50.4
+      min: 30
+      std: 14.188023118109161
+    total: 5
+  male:
+    age_stats:
+      max: 69
+      mean: 54
+      min: 33
+      std: 11.47170431975999
+    total: 11
+leukoplakia:
+  female:
+    age_stats:
+      max: 55
+      mean: 45
+      min: 35
+      std: 14.142135623730951
+    total: 2
+  male:
+    age_stats:
+      max: 71
+      mean: 55.888888888888886
+      min: 50
+      std: 6.233868069755014
+    total: 9
+normal:
+  female:
+    age_stats:
+      max: 29
+      mean: 20.776470588235295
+      min: 16
+      std: 2.227407582328642
+    total: 85
+  male:
+    age_stats:
+      max: 39
+      mean: 25.585365853658537
+      min: 20
+      std: 5.558667150298251
+    total: 41
+psychogenic_dysphonia:
+  female:
+    age_stats:
+      max: 68
+      mean: 50.785714285714285
+      min: 26
+      std: 12.783273755657738
+    total: 14
+  male:
+    age_stats:
+      max: 58
+      mean: 53.5
+      min: 49
+      std: 6.363961030678928
+    total: 2
+recurrent_paralysis:
+  female:
+    age_stats:
+      max: 75
+      mean: 57.88461538461539
+      min: 40
+      std: 10.370446173919126
+    total: 26
+  male:
+    age_stats:
+      max: 78
+      mean: 68.5
+      min: 62
+      std: 5.622375931144333
+    total: 10
+reinkes_edema:
+  female:
+    age_stats:
+      max: 77
+      mean: 52.46153846153846
+      min: 43
+      std: 9.955027076937768
+    total: 13
+spasmodic_dysphonia:
+  female:
+    age_stats:
+      max: 82
+      mean: 67.33333333333333
+      min: 46
+      std: 11.72461797529739
+    total: 6
+  male:
+    age_stats:
+      max: 35
+      mean: 35
+      min: 35
+      std: null
+    total: 1
+vocal_fold_carcinoma:
+  male:
+    age_stats:
+      max: 75
+      mean: 60.8
+      min: 44
+      std: 11.497825881443848
+    total: 5
+vocal_fold_polyp:
+  female:
+    age_stats:
+      max: 68
+      mean: 47.2
+      min: 32
+      std: 13.809417076763234
+    total: 5
+  male:
+    age_stats:
+      max: 78
+      mean: 53
+      min: 30
+      std: 18.627936010197157
+    total: 5
