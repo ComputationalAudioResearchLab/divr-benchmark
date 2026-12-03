@@ -6,6 +6,7 @@ from .download import Download
 from .logger import Logger
 from .task_generator import VERSIONS, collect_diagnosis_terms, generate_tasks
 from .data_counter import data_counter
+from .task_generator.shipped_tasks import generate_shipped_tasks
 
 
 class Main(ClassArgParser):
@@ -37,6 +38,18 @@ class Main(ClassArgParser):
             version=version,
             data_store_path=data_store_path,
             output_path=output_path,
+        )
+
+    async def generate_shipped_tasks(
+        self,
+        data_store_path: Path,
+        output_path: Path,
+        cross_test_databases: List[str] = [],
+    ):
+        await generate_shipped_tasks(
+            source_path=data_store_path,
+            tasks_path=output_path,
+            cross_test_databases=cross_test_databases,
         )
 
 

@@ -72,7 +72,7 @@ benchmark = Benchmark(
 diag_map = diagnosis_maps.CaRLab_2025()
 
 task = benchmark.load_task(
-    task_path="/home/user/divr_benchmark/tasks/all",
+    task_path="/home/user/divr_benchmark/tasks/v2/all",
     diag_level=None,
     diagnosis_map=diag_map,
     load_audios=True,
